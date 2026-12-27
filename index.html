@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gym Management - Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="center-page">
+
+  <div class="box">
+    <h2 id="formTitle">Login</h2>
+    <form id="authForm">
+      <label for="username">Username</label>
+      <input type="text" id="username" required>
+
+      <label for="password">Password</label>
+      <input type="password" id="password" required>
+
+      <p id="msg"></p>
+      <button type="submit" id="submitBtn" class="btn-dark full">Login</button>
+    </form>
+
+    <p class="switch">
+      <span id="switchText">No account yet?</span>
+      <a href="#" id="switchBtn">Register</a>
+    </p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
